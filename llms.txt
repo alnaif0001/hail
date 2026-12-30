@@ -5,7 +5,7 @@
 - الإعداد: نايف الدريويش (Naif Alduraywish)
 - اللغة: العربية
 - دليل مستقل، لا يمثّل أي جهة رسمية
-- آخر مراجعة: 2026-12-29
+- آخر مراجعة: 2026-12-30
 - بيانات الأماكن بصيغة JSON: https://hail.naifalduraywish.com/places.json
 - عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
 
@@ -42,7 +42,7 @@
 - [أسئلة عن حايل](https://hail.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
 - [المعالم](https://hail.naifalduraywish.com/landmarks.html): 24 مكانًا بمواقعها
 - [قبل ما تجي](https://hail.naifalduraywish.com/before.html): 12 نقطة عملية
-- [وين تاكل وتتقهوى](https://hail.naifalduraywish.com/eat.html): 34 مكانًا بأحيائها
+- [وين تاكل وتتقهوى](https://hail.naifalduraywish.com/eat.html): 54 مكانًا بأحيائها
 - [السفرة الحايلية](https://hail.naifalduraywish.com/food.html): 16 صنفًا ومتى تؤكل
 - [الأرض والنقوش](https://hail.naifalduraywish.com/history.html): ثمانية أبواب عن الأرض
 - [الجبل والرمل](https://hail.naifalduraywish.com/nature.html): الأودية والطير والشجر

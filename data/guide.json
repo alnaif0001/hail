@@ -3138,6 +3138,459 @@
     "c71"
    ],
    "checked": "قُرئت 2026-12-29"
+  },
+  {
+   "id": "khosh-hof",
+   "name": "خوش حوف للأكلات الشعبية",
+   "kind": "مطعم",
+   "area": "شارع فهد العلي العريفي، حي النقرة",
+   "p": "كبسة ودجاج وشعبيات، وزباينهم يرجعون لها. يقفل بين الغداء والعشاء، والطلبات الكبيرة كلّمهم عنها قبل يوم.",
+   "tags": [
+    "taste"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "خوش حوف للاكلات الشعبية حائل",
+   "src": [
+    "c89"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "mazah-anbar",
+   "name": "مزه وعنبر للأكلات الشعبية",
+   "kind": "مطعم",
+   "area": "طريق عقدة، حي الوسيطاء",
+   "p": "على طريقك إلى عقدة. رز مزه وعنبر، ومعه دجاج فرن أو مندي أو مضغوط.",
+   "tags": [
+    "taste",
+    "near"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "مزه وعنبر للأكلات الشعبية حائل",
+   "src": [
+    "c90"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ghrash",
+   "name": "غراش",
+   "kind": "حلا",
+   "area": "شارع الإمام محمد بن سعود، حي المطار",
+   "p": "مقشوش طازج كل يوم، حالي ومالح، ومعه حنيني وعصيدة. الطلب من شباك خارجي، فخذه معك.",
+   "tags": [
+    "taste",
+    "turath"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "غراش GHRASH مقشوش حائل",
+   "src": [
+    "c91"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "shuma",
+   "name": "مقشوش شومه",
+   "kind": "حلا",
+   "area": "حي المنتزه الغربي",
+   "p": "محل كامل لصنف واحد: المقشوش، حلا حايل الذي سُمي حلوى وطنية في 2023. الصحن الكلاسيكي يكفي اثنين أكلهم خفيف.",
+   "tags": [
+    "taste",
+    "turath"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "مقشوش شومه حائل",
+   "src": [
+    "c92"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "kubaiba-awwal",
+   "name": "كبيبة أول",
+   "kind": "مطعم",
+   "area": "شارع الأمير سلطان، حي الوسيطاء",
+   "p": "كبيبا حايلية، ومنها محشية بلحم حاشي، ومعها ملفوف وورق عنب. آراء الزوار فيه متفاوتة، فابدأ بطلب صغير.",
+   "tags": [
+    "taste",
+    "turath"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family"
+   ],
+   "map": "كبيبة أول حائل",
+   "src": [
+    "c30",
+    "c93"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "dates-market",
+   "name": "سوق التمور العام",
+   "kind": "سوق",
+   "area": "حي سماح",
+   "p": "ساحة مفتوحة تلقى فيها خلاص حايل وفنخة حايل وغيرها، ومعها مضير وبهارات وأعشاب بر. ذق قبل ما تشتري.",
+   "tags": [
+    "taste",
+    "turath"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "سوق التمور العام بحائل",
+   "src": [
+    "c94"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "sahab",
+   "name": "سحاب حائل للشعبيات",
+   "kind": "سوق",
+   "area": "حي المزعبر، جنب السوق الشعبي الجديد",
+   "p": "محل تديره سيدة من حايل: سمن وبقل وكليجا وصرار حايلي وسلال قهوة شغل يد. هنا هدايا الطريق.",
+   "tags": [
+    "taste",
+    "turath"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "سحاب حائل للشعبيات",
+   "src": [
+    "c95",
+    "c96"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ghaba",
+   "name": "الغابة الصغيرة",
+   "kind": "مقهى",
+   "area": "قرية عقدة",
+   "p": "كان اسمها حير عقدة. حديقة بين الجبال فيها طيور وبحيرة بط وجسر معلق وألعاب، وداخلها كوفي. للعيال قبل القهوة.",
+   "tags": [
+    "view",
+    "kids",
+    "near"
+   ],
+   "near": null,
+   "who": [
+    "family",
+    "kids"
+   ],
+   "map": "الغابة الصغيرة حير عقدة حائل",
+   "src": [
+    "c97"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "amala",
+   "name": "أمالا",
+   "kind": "مطعم",
+   "area": "طرف جبال أجا، جهة عقدة",
+   "p": "مطبخ لبناني وخليجي وجلسة خارجية تحت جبل مضاء بالليل. يفتح المغرب، فخله للعشاء.",
+   "tags": [
+    "view"
+   ],
+   "near": null,
+   "who": [
+    "duo",
+    "family"
+   ],
+   "map": "مطعم آمالا حائل",
+   "src": [
+    "c98",
+    "c99"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "me-gusta",
+   "name": "مي غوستا",
+   "kind": "مطعم",
+   "area": "جنب حديقة السلام",
+   "p": "مطعم ومقهى يطل على جبل أجا، جلساته برا صيف وشتاء ولكل طاولة دفاية. فطور من الصباح، ومقلوبة لمن يبي غداء.",
+   "tags": [
+    "view",
+    "kids"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "ME GUSTA مي غوستا حائل",
+   "src": [
+    "c100",
+    "c101"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ghaihab",
+   "name": "غيهب",
+   "kind": "مقهى",
+   "area": "طريق الملك فهد، حي أجا",
+   "p": "قهوة وبراونيز في مكان هادي، ينفع لمن معه كتاب أو جهاز.",
+   "tags": [
+    "taste"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo"
+   ],
+   "map": "غيهب كافيه حائل",
+   "src": [
+    "c102"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "thamd",
+   "name": "ثمد أعيرف",
+   "kind": "مقهى",
+   "area": "شارع الرياض، حي العليا",
+   "p": "مقابل قلعة أعيرف، وسطحه يطل عليها. اطلع القلعة العصر، وانزل اشرب قهوتك وهي قدامك.",
+   "tags": [
+    "view",
+    "near"
+   ],
+   "near": "قلعة أعيرف",
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "مقهى ثمد أعيرف حائل",
+   "src": [
+    "c103",
+    "c104"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "marsaai",
+   "name": "مرساي",
+   "kind": "مطعم",
+   "area": "شارع الأمير سعود بن عبدالمحسن، حي النقرة",
+   "p": "سمك في وسط الصحراء: تختار سمكتك ويشوونها أو يقلونها، وفيه برياني روبيان وسوشي. وفيه قسم عوائل.",
+   "tags": [
+    "taste",
+    "kids"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "مرساي حائل",
+   "src": [
+    "c25",
+    "c105",
+    "c106"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "burtuqala",
+   "name": "برتقالة حائل",
+   "kind": "مزرعة",
+   "area": "طريق التربية، القاعد",
+   "p": "مشتل وبستان حمضيات شمال المدينة: برتقال وكمكوات وعسل بر تشتريه من عندهم. ما هو مطعم، واتصل قبل ما تروح.",
+   "tags": [
+    "taste",
+    "kids"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "مشتل واستراحة برتقالة حائل القاعد",
+   "src": [
+    "c107"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ribosta",
+   "name": "ريبوستا كوفي",
+   "kind": "مقهى",
+   "area": "طريق الملك عبدالعزيز، جبة",
+   "p": "قهوتك في جبة قبل النقوش أو بعدها: مقطرة وبانكيك وكوكيز. يفتح أغلب الأيام 24 ساعة.",
+   "tags": [
+    "near"
+   ],
+   "near": "نقوش جبة",
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "ريبوستا كوفي جبة",
+   "src": [
+    "c108"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "rabia-jubbah",
+   "name": "مطعم الربيع",
+   "kind": "مطعم",
+   "area": "جبة",
+   "p": "غداء جبة العملي: رز ودجاج وسلطات، ويفتح 24 ساعة. مطعم بسيط، وقد تنتظر طلبك في الزحمة.",
+   "tags": [
+    "near"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "مطعم الربيع جبة",
+   "src": [
+    "c109"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "art-baqaa",
+   "name": "آرت شاي وقهوة",
+   "kind": "مقهى",
+   "area": "طريق الملك عبدالعزيز، بقعاء",
+   "p": "بيت شاي في بقعاء: شاي على النار وشاي نعناع، ومعه معجنات طازجة. يفتح بعد الظهر.",
+   "tags": [
+    "taste"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "آرت شاي وقهوة بقعاء",
+   "src": [
+    "c110"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "fadak",
+   "name": "تراث فدك",
+   "kind": "مطعم",
+   "area": "الحائط، جنوب المنطقة",
+   "p": "اسمه من فدك، الاسم القديم للحائط. دجاج مظبي ومدفون ومقلوبة، وفيه قسم عوائل.",
+   "tags": [
+    "taste",
+    "near"
+   ],
+   "near": "واحة الحائط",
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "مطعم تراث فدك الحائط",
+   "src": [
+    "c111"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "anbar-shinan",
+   "name": "مطعم ومطبخ العنبر",
+   "kind": "مطعم",
+   "area": "الشنان",
+   "p": "لحم حاشي على رز عنبر، وفيه قسم عوائل ويفتح 24 ساعة. ينفعك إذا كنت راجعًا من سلمى أو فيد.",
+   "tags": [
+    "taste"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "مطعم ومطبخ العنبر الشنان",
+   "src": [
+    "c112"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ghazal",
+   "name": "غنى الغزال للوجبات الشعبية",
+   "kind": "مطعم",
+   "area": "الغزالة، عند الدوار على طريق الملك عبدالله",
+   "p": "المضغوط هو صنفهم، ومعه دجاج على الفحم. يفتح 24 ساعة، ومحطة طيبة للي رايح جنوب المنطقة.",
+   "tags": [
+    "taste"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "مطعم غنى الغزال الغزالة",
+   "src": [
+    "c113"
+   ],
+   "checked": "2026-12-30"
   }
  ],
  "routes": [
@@ -7535,6 +7988,181 @@
    "pub": "L'argus",
    "url": "https://www.largus.fr/actualite-automobile/dakar-2027-le-parcours-et-les-etapes-de-la-49e-edition-du-rallye-raid-30046559.html",
    "date": "2026-05-05"
+  },
+  {
+   "id": "c89",
+   "pub": "خرائط قوقل",
+   "title": "خوش حوف للاكلات الشعبية",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%AE%D9%88%D8%B4%20%D8%AD%D9%88%D9%81%20%D9%84%D9%84%D8%A7%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJbZyQNvs_dhURddpLxsn-pgY",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c90",
+   "pub": "خرائط قوقل",
+   "title": "مزه وعنبر للأكلات الشعبية",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D9%87%20%D9%88%D8%B9%D9%86%D8%A8%D8%B1%20%D9%84%D9%84%D8%A3%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJyTKMJwBBdhURRxBUt58UX70",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c91",
+   "pub": "خرائط قوقل",
+   "title": "غراش GHRASH",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%BA%D8%B1%D8%A7%D8%B4%20GHRASH%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJ_Q3_nF9BdhURzaoEccH-sjk",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c92",
+   "pub": "خرائط قوقل",
+   "title": "مقشوش شومه",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D8%B4%D9%88%D8%B4%20%D8%B4%D9%88%D9%85%D9%87%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJmfIMWkNBdhURZsB8DA603tc",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c93",
+   "pub": "خرائط قوقل",
+   "title": "كبيبة أول",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A8%D9%8A%D8%A8%D8%A9%20%D8%A3%D9%88%D9%84%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJqQeH4SRHdhURkHEZoHqPHhA",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c94",
+   "pub": "خرائط قوقل",
+   "title": "سوق التمور العام بحائل",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AA%D9%85%D9%88%D8%B1%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%D8%A8%D8%AD%D8%A7%D8%A6%D9%84%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJq7yBTN5GdhURvY0FcWybDwM",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c95",
+   "pub": "الموقع الرسمي للمتجر",
+   "title": "سحاب حايل",
+   "url": "https://sahabhail.com/",
+   "date": "2026"
+  },
+  {
+   "id": "c96",
+   "pub": "خرائط قوقل",
+   "title": "سحاب حائل للشعبيات",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%AD%D8%A7%D8%A8%20%D8%AD%D8%A7%D8%A6%D9%84%20%D9%84%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A7%D8%AA%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJaXH0SABHdhUR23_yQk2aZrI",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c97",
+   "pub": "خرائط قوقل",
+   "title": "الغابة الصغيرة، حير عقدة سابقًا",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%BA%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9%D8%8C%20%D8%AD%D9%8A%D8%B1%20%D8%B9%D9%82%D8%AF%D8%A9%20%D8%B3%D8%A7%D8%A8%D9%82%D9%8B%D8%A7%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJ-9fAJbQVdhURxfdnOvHWVCU",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c98",
+   "pub": "دليل السعودية",
+   "title": "مطعم أمالا",
+   "url": "https://www.saudi-guide.com/place/900000456",
+   "date": null
+  },
+  {
+   "id": "c99",
+   "pub": "خرائط قوقل",
+   "title": "مطعم آمالا",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A2%D9%85%D8%A7%D9%84%D8%A7%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJQ9chcwBBdhUR0qzy_uUkFAg",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c100",
+   "pub": "دليل السعودية",
+   "title": "مي قوستا",
+   "url": "https://www.saudi-guide.com/place/900000463",
+   "date": null
+  },
+  {
+   "id": "c101",
+   "pub": "خرائط قوقل",
+   "title": "ME GUSTA مي غوستا",
+   "url": "https://www.google.com/maps/search/?api=1&query=ME%20GUSTA%20%D9%85%D9%8A%20%D8%BA%D9%88%D8%B3%D8%AA%D8%A7%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJhTEuPoZBdhURirjSM-zvjQk",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c102",
+   "pub": "خرائط قوقل",
+   "title": "غيهب كافيه",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%BA%D9%8A%D9%87%D8%A8%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJLZ5IHOZHdhURtKtgeB8QDR0",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c103",
+   "pub": "الموقع الرسمي للمقهى",
+   "title": "مقهى ثمد",
+   "url": "https://thamd.sa/",
+   "date": "2025"
+  },
+  {
+   "id": "c104",
+   "pub": "خرائط قوقل",
+   "title": "مقهى ثمد أعيرف",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%AB%D9%85%D8%AF%20%D8%A3%D8%B9%D9%8A%D8%B1%D9%81%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJNYPQFGpHdhURwFyR2CpGf8s",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c105",
+   "pub": "الموقع الرسمي للمطعم",
+   "title": "مطعم مرساي",
+   "url": "https://marsaai.com/",
+   "date": null
+  },
+  {
+   "id": "c106",
+   "pub": "خرائط قوقل",
+   "title": "مطعم مرساي",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%B1%D8%B3%D8%A7%D9%8A%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJd_YPPKlAdhURY6vqtMNOuLA",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c107",
+   "pub": "خرائط قوقل",
+   "title": "مشتل واستراحة برتقالة حائل",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B4%D8%AA%D9%84%20%D9%88%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A9%20%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJoQEGPsz1dhURQAVAT9j25eA",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c108",
+   "pub": "خرائط قوقل",
+   "title": "ريبوستا كوفي جبة",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D9%8A%D8%A8%D9%88%D8%B3%D8%AA%D8%A7%20%D9%83%D9%88%D9%81%D9%8A%20%D8%AC%D8%A8%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJP-wAK861dRURU1XDLn_2LBU",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c109",
+   "pub": "خرائط قوقل",
+   "title": "مطعم الربيع جبة",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9%20%D8%AC%D8%A8%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJd6Bxpnu1dRURaLubdaFQEE8",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c110",
+   "pub": "خرائط قوقل",
+   "title": "آرت شاي وقهوة بقعاء",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D8%AA%20%D8%B4%D8%A7%D9%8A%20%D9%88%D9%82%D9%87%D9%88%D8%A9%20%D8%A8%D9%82%D8%B9%D8%A7%D8%A1%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJ_ZREhcpddxURZw4dBiRxchQ",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c111",
+   "pub": "خرائط قوقل",
+   "title": "مطعم تراث فدك",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AA%D8%B1%D8%A7%D8%AB%20%D9%81%D8%AF%D9%83%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJT3zW4drnmBURau8QgTBlAaI",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c112",
+   "pub": "خرائط قوقل",
+   "title": "مطعم ومطبخ العنبر الشنان",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%88%D9%85%D8%B7%D8%A8%D8%AE%20%D8%A7%D9%84%D8%B9%D9%86%D8%A8%D8%B1%20%D8%A7%D9%84%D8%B4%D9%86%D8%A7%D9%86%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJOThVSAnzdxURdFeVKwxcGSw",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "c113",
+   "pub": "خرائط قوقل",
+   "title": "مطعم غنى الغزال لتقديم الوجبات الشعبية",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%BA%D9%86%D9%89%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%20%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85%20%D8%A7%D9%84%D9%88%D8%AC%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84&query_place_id=ChIJqzLoNQDXnRUR25KTMf5YhiA",
+   "date": "2026-12-30"
   },
   {
    "id": "t1",
