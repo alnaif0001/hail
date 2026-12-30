@@ -1,0 +1,61 @@
+# أشياء لا تعرفها عن حايل
+
+> دليل مستقل عن حايل في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-29
+- بيانات الأماكن بصيغة JSON: https://hail.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [برنامج حائل ليوم واحد ويومين وثلاثة، بالساعات](https://hail.naifalduraywish.com/one-day.html): يوم للمدينة، ويوم للشمال، ويوم للجنوب.
+- [أوقات معالم حائل وأسعار التذاكر في جدول واحد](https://hail.naifalduraywish.com/hours-tickets.html): كتبنا المؤكد، وكتبنا بجنبه متى أُعلن.
+- [وين تفطر في حائل؟](https://hail.naifalduraywish.com/breakfast.html): بين فول البحيرة وبيت طين وسط الجبل.
+- [مطاعم شعبية في حائل](https://hail.naifalduraywish.com/hail-food.html): ورق عنب محشي، وقمح مجروش، ومجلس كان اسمه القهوة.
+- [كافيهات حائل](https://hail.naifalduraywish.com/cafes.html): صخرة داخل مقهى، ومقهى فوق جبل، وقهوة ما تقفل.
+- [حائل مع الأطفال](https://hail.naifalduraywish.com/kids.html): يقطفون بيدهم، ويركبون خيل، ويعدّون أبراج القشلة.
+- [جبة والنفود من حائل](https://hail.naifalduraywish.com/jubbah-day.html): نقوش الصبح، وقهوة الظهر، ورمل أحمر وقت الغروب.
+- [أفضل وقت لزيارة حائل وفعاليات شتاء 2027](https://hail.naifalduraywish.com/best-time.html): الشتاء للنار والقهوة، والربيع للزهر، والصيف للعنب والكبيبا.
+- [كيف توصل حائل](https://hail.naifalduraywish.com/getting-there.html): المطار قريب من وسط المدينة، واسمه تغيّر في ديسمبر 2026.
+- [وش تشتري من حائل؟](https://hail.naifalduraywish.com/gifts.html): أشياء ما تلقاها بهذا الاسم إلا هنا.
+- [ليش سميت حائل بهذا الاسم؟](https://hail.naifalduraywish.com/hail-name.html): كان الاسم للوادي، ثم صار للمدينة.
+- [مخيمات حائل والتخييم في النفود](https://hail.naifalduraywish.com/camping.html): نار وقهوة ونجوم. بس رتبها صح.
+
+## معالم
+- [نقوش جبة في حائل](https://hail.naifalduraywish.com/jubbah-rock-art.html): ناس وقفوا على ضفة بحيرة ونقشوا ما رأوه. البحيرة راحت، والنقوش باقية.
+- [نقوش الشويمس في حائل](https://hail.naifalduraywish.com/shuwaymis.html): أسد بطول مترين، وكلاب مربوطة بخصر الصياد، وطريق طويل يحتاج ترتيبًا.
+- [قلعة أعيرف في حائل](https://hail.naifalduraywish.com/aarif-fort.html): كانت تراقب الجنوب، ثم صارت تعلن الإفطار. واليوم تشوف منها حايل كلها.
+- [قصر القشلة في حائل](https://hail.naifalduraywish.com/qishlah-palace.html): اسمه تركي ومعناه الثكنة، وبناؤه من طين حايل.
+- [سوق برزان وأبراجه والمنطقة المركزية في حائل](https://hail.naifalduraywish.com/barzan.html): برجان من قصر راح، وسوق ما راح، وممشى جديد يجمع الاثنين.
+- [مطل حاتم الطائي في جبل السمراء بحائل](https://hail.naifalduraywish.com/samra-hatim.html): في أعلاه موضع يسمونه الموقدة، والمدينة كلها تحته.
+- [عقدة في حائل](https://hail.naifalduraywish.com/uqdah.html): قرية كان بابها شقًا بين جبلين، يضيق إلى مترين.
+- [جبال أجا في حائل](https://hail.naifalduraywish.com/aja-mountains.html): ما تحتاج تبعد عن حايل حتى تدخل الجبل.
+- [توارن في حائل](https://hail.naifalduraywish.com/tuwarin.html): وادٍ من النخل والعنب، وفي آخره قصر يحمل اسم أكرم العرب.
+- [براكين سلمى في حائل](https://hail.naifalduraywish.com/salma-volcanoes.html): ناس عاشوا قرونًا فوق بركان وما دروا.
+- [مدينة فيد التاريخية في حائل](https://hail.naifalduraywish.com/fayd.html): هنا كان الحاج يترك متاعه، ويرجع بعد الحج يلقاه.
+- [متاحف حائل](https://hail.naifalduraywish.com/museums.html): أكثرها بيوت أهلها فتحوها للناس.
+
+## فصول الدليل
+- [حايل](https://hail.naifalduraywish.com/): الخريطة والبداية
+- [أسئلة عن حايل](https://hail.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [المعالم](https://hail.naifalduraywish.com/landmarks.html): 24 مكانًا بمواقعها
+- [قبل ما تجي](https://hail.naifalduraywish.com/before.html): 12 نقطة عملية
+- [وين تاكل وتتقهوى](https://hail.naifalduraywish.com/eat.html): 34 مكانًا بأحيائها
+- [السفرة الحايلية](https://hail.naifalduraywish.com/food.html): 16 صنفًا ومتى تؤكل
+- [الأرض والنقوش](https://hail.naifalduraywish.com/history.html): ثمانية أبواب عن الأرض
+- [الجبل والرمل](https://hail.naifalduraywish.com/nature.html): الأودية والطير والشجر
+- [الجديد والفعاليات](https://hail.naifalduraywish.com/new.html): 15 فعالية بتواريخها
+- [حايل بالأرقام](https://hail.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
+- [الناس والصنعة](https://hail.naifalduraywish.com/people.html): حرف وعادات وكلمات
+- [صُنع في حايل](https://hail.naifalduraywish.com/products.html): 18 منتجًا ومن يصنعها
+- [المسارات](https://hail.naifalduraywish.com/routes.html): خمس خطط بالساعات
+- [أشياء لا تعرفها](https://hail.naifalduraywish.com/secrets.html): 27 معلومة قصيرة
+- [الرياضة والعلم والوجوه](https://hail.naifalduraywish.com/society.html): الديربي والمدارس والكتّاب
+- [الحكاية](https://hail.naifalduraywish.com/story.html): 25 محطة وصور قديمة
+- [الجولة المجسّمة](https://hail.naifalduraywish.com/tour.html): أجا والمدينة من فوق
+- [جولة جبة](https://hail.naifalduraywish.com/tour-jubbah.html): البحيرة وظل الجبل
+- [جولة سلمى](https://hail.naifalduraywish.com/tour-salma.html): الفوهات وحصن فيد
+- [رتّب رحلتك](https://hail.naifalduraywish.com/trip.html): خطة على مقاسك
+- [عن الدليل](https://hail.naifalduraywish.com/about.html): الإعداد والمصادر والصور

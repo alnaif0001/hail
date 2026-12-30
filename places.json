@@ -1,0 +1,535 @@
+{
+ "city": "حايل",
+ "updated": "2026-12-29",
+ "source": "https://hail.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "aarif",
+   "name": "قلعة أعيرف",
+   "area": "على جبل يطل على وسط المدينة",
+   "about": "مدفعها كان يقول لأهل حايل أفطروا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%A3%D8%B9%D9%8A%D8%B1%D9%81%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/aarif-fort.html",
+   "geo": [
+    27.51711,
+    41.70332
+   ]
+  },
+  {
+   "id": "qishlah",
+   "name": "قصر القشلة",
+   "area": "وسط مدينة حايل",
+   "about": "معسكر من طين صار ساحة للفعاليات",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D9%82%D8%B4%D9%84%D8%A9%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/qishlah-palace.html",
+   "geo": [
+    27.51917,
+    41.69444
+   ]
+  },
+  {
+   "id": "barzan",
+   "name": "سوق برزان الشعبي",
+   "area": "وسط حايل، عند موقع قصر برزان",
+   "about": "السوق القديم اللي تلقى فيه الكليجا والبهارات والأعشاب والعسل، ومعها الفخار والأواني والملابس التراثية. ممراته مرصوفة بالجرانيت، وتمشيه كله على رجلك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A8%D8%B1%D8%B2%D8%A7%D9%86%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/barzan.html"
+  },
+  {
+   "id": "central",
+   "name": "المنطقة المركزية",
+   "area": "قلب المدينة، بين برزان والقشلة وأعيرف",
+   "about": "وسط المدينة بعد أكتوبر 2026",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/barzan.html"
+  },
+  {
+   "id": "fawzan",
+   "name": "بيت الفوزان التراثي",
+   "area": "مدينة حايل",
+   "about": "شبّة كل ثلاثاء، والباب مفتوح",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D9%81%D9%88%D8%B2%D8%A7%D9%86%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/museums.html",
+   "note": "مفتوح للزوار مجانًا، والشبّة كل ثلاثاء من العصر إلى العشاء (نوفمبر 2026)"
+  },
+  {
+   "id": "matroud",
+   "name": "متحف خالد المطرود",
+   "area": "مدينة حايل",
+   "about": "مجلس يغيّر شكله بين الصيف والشتاء",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A7%D9%84%D9%85%D8%B7%D8%B1%D9%88%D8%AF%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/museums.html"
+  },
+  {
+   "id": "regional-museum",
+   "name": "متحف حائل الإقليمي",
+   "area": "حي البحيرة",
+   "about": "ابدأ منه ثم اطلع للبر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%AD%D8%A7%D8%A6%D9%84%20%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/museums.html"
+  },
+  {
+   "id": "samra",
+   "name": "جبل السمراء ومطل حاتم الطائي",
+   "area": "شرق وسط المدينة",
+   "about": "هنا يُروى أن حاتم كان يشب ناره",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%A7%D9%84%D8%B3%D9%85%D8%B1%D8%A7%D8%A1%20%D9%88%D9%85%D8%B7%D9%84%20%D8%AD%D8%A7%D8%AA%D9%85%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/samra-hatim.html",
+   "geo": [
+    27.52276,
+    41.73563
+   ]
+  },
+  {
+   "id": "mashar",
+   "name": "وادي مشار والمغواة",
+   "area": "شمال غرب المدينة، في طرف جبال أجا",
+   "about": "جرانيت وردي على باب المدينة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D9%85%D8%B4%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%BA%D9%88%D8%A7%D8%A9%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/aja-mountains.html",
+   "geo": [
+    27.56667,
+    41.63333
+   ]
+  },
+  {
+   "id": "uqdah",
+   "name": "عقدة",
+   "area": "وسط جبال أجا، نحو 15 كم غرب المدينة",
+   "about": "قرية مدخلها شق بين جبلين",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%82%D8%AF%D8%A9%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/uqdah.html",
+   "geo": [
+    27.52748,
+    41.59333
+   ]
+  },
+  {
+   "id": "adham",
+   "name": "مقهى الأدهم",
+   "area": "منطقة الأدهم بين الجبال، أطراف حايل",
+   "about": "جلسة مفتوحة بين الجبال تعرف بأمسيات السامري، وفيها ركن أنشطة للأطفال. منطقة الأدهم حوله فيها أكثر من مقهى.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%A7%D9%84%D8%A3%D8%AF%D9%87%D9%85%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/uqdah.html"
+  },
+  {
+   "id": "tuwarin",
+   "name": "توارن",
+   "area": "في عمق جبال أجا، نحو 65 كم شمال غرب حايل",
+   "about": "قرية حاتم الطائي في الرواية",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AA%D9%88%D8%A7%D8%B1%D9%86%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/tuwarin.html"
+  },
+  {
+   "id": "dhuldhul",
+   "name": "وادي ضلضل",
+   "area": "الطرف الغربي لجبال أجا باتجاه موقق، نحو 50 كم من حايل",
+   "about": "غدران بين صخور الجرانيت بعد المطر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B6%D9%84%D8%B6%D9%84%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/aja-mountains.html"
+  },
+  {
+   "id": "jubbah-rock",
+   "name": "نقوش جبل أم سنمان في جبة",
+   "area": "شمال غرب بلدة جبة، نحو 90 كم من حايل",
+   "about": "جبل كان يطل على بحيرة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D9%82%D9%88%D8%B4%20%D8%AC%D8%A8%D9%84%20%D8%A3%D9%85%20%D8%B3%D9%86%D9%85%D8%A7%D9%86%20%D9%81%D9%8A%20%D8%AC%D8%A8%D8%A9%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/jubbah-rock-art.html",
+   "note": "السبت إلى الخميس من 9 صباحًا إلى 5 مساءً، والجمعة من 1 ظهرًا إلى 6 مساءً، والدخول بدون تذكرة (موقع روح السعودية، قُرئ في 29 ديسمبر 2026)",
+   "geo": [
+    28.01056,
+    40.91306
+   ]
+  },
+  {
+   "id": "naif-palace",
+   "name": "قصر النايف في جبة",
+   "area": "بلدة جبة، بين النخيل",
+   "about": "الغرفة التي شربت فيها الليدي آن بلنت قهوتها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D9%86%D8%A7%D9%8A%D9%81%20%D9%81%D9%8A%20%D8%AC%D8%A8%D8%A9%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/jubbah-day.html",
+   "geo": [
+    28.017,
+    40.933
+   ]
+  },
+  {
+   "id": "nafud",
+   "name": "النفود الكبير",
+   "area": "يبدأ شمال حايل ويحيط بجبة",
+   "about": "رمل أحمر يغذي صحراء ثانية",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%86%D9%81%D9%88%D8%AF%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/jubbah-day.html"
+  },
+  {
+   "id": "misma",
+   "name": "جبال المسمى وجِمال الصخر",
+   "area": "نحو 180 كم غرب حايل",
+   "about": "جمال بحجمها الحقيقي عمرها 12 ألف سنة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D8%A7%D9%84%20%D8%A7%D9%84%D9%85%D8%B3%D9%85%D9%89%20%D9%88%D8%AC%D9%90%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D8%B5%D8%AE%D8%B1%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/landmarks.html",
+   "geo": [
+    27.28348,
+    40.07122
+   ]
+  },
+  {
+   "id": "shuwaymis",
+   "name": "نقوش الشويمس",
+   "area": "جبلا المنجور وراط، نحو 250 كم جنوب حايل",
+   "about": "دلّهم عليه راعي إبل سنة 2001",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D9%82%D9%88%D8%B4%20%D8%A7%D9%84%D8%B4%D9%88%D9%8A%D9%85%D8%B3%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/shuwaymis.html",
+   "geo": [
+    26.15361,
+    39.89167
+   ]
+  },
+  {
+   "id": "salma-nayi",
+   "name": "سلمى جيوبارك وبلدة النعي",
+   "area": "جبال سلمى جنوب شرق حايل",
+   "about": "حديقة جيولوجية عالمية وعين تُنسب لعنترة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%84%D9%85%D9%89%20%D8%AC%D9%8A%D9%88%D8%A8%D8%A7%D8%B1%D9%83%20%D9%88%D8%A8%D9%84%D8%AF%D8%A9%20%D8%A7%D9%84%D9%86%D8%B9%D9%8A%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/salma-volcanoes.html",
+   "geo": [
+    27.1755,
+    42.29
+   ]
+  },
+  {
+   "id": "tabah",
+   "name": "قرية طابة القديمة",
+   "area": "سفوح جبال سلمى، بين 80 و90 كم جنوب شرق حايل",
+   "about": "ناس عاشوا قرونًا على بركان وما دروا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%B7%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/salma-volcanoes.html",
+   "geo": [
+    27.0284,
+    42.1681
+   ]
+  },
+  {
+   "id": "hutaymah",
+   "name": "فوهة الهتيمة",
+   "area": "شرق جبال سلمى، قرب طابة",
+   "about": "حفرة عمقها 110 أمتار تطل عليها من فوق",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D9%87%D8%A9%20%D8%A7%D9%84%D9%87%D8%AA%D9%8A%D9%85%D8%A9%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/salma-volcanoes.html",
+   "geo": [
+    26.988,
+    42.2478
+   ]
+  },
+  {
+   "id": "fayd",
+   "name": "مدينة فيد التاريخية",
+   "area": "نحو 120 كم جنوب شرق حايل",
+   "about": "صندوق أمانات الحجاج",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%81%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/fayd.html",
+   "geo": [
+    27.12028,
+    42.5225
+   ]
+  },
+  {
+   "id": "samira",
+   "name": "سميراء على درب زبيدة",
+   "area": "نحو 140 كم جنوب شرق حايل",
+   "about": "دعاء رجل عمره 13 قرنًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%85%D9%8A%D8%B1%D8%A7%D8%A1%20%D8%B9%D9%84%D9%89%20%D8%AF%D8%B1%D8%A8%20%D8%B2%D8%A8%D9%8A%D8%AF%D8%A9%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/fayd.html"
+  },
+  {
+   "id": "hait",
+   "name": "الحائط، فدك القديمة",
+   "area": "نحو 250 كم جنوب غرب حايل",
+   "about": "ملك بابل كتب اسمه هنا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AD%D8%A7%D8%A6%D8%B7%D8%8C%20%D9%81%D8%AF%D9%83%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/shuwaymis.html",
+   "geo": [
+    25.98608,
+    40.47214
+   ]
+  },
+  {
+   "id": "barzan",
+   "name": "أبراج برزان وسوقها",
+   "area": "وسط حايل القديم",
+   "about": "برجان بقيا من قصر من 3 طوابق",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC%20%D8%A8%D8%B1%D8%B2%D8%A7%D9%86%20%D9%88%D8%B3%D9%88%D9%82%D9%87%D8%A7%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/landmarks.html",
+   "note": "السوق يوميًا من 9 صباحًا إلى 10 مساءً، والخميس إلى 11 مساءً (حسب دليل محدّث في سبتمبر 2025)",
+   "geo": [
+    27.52534,
+    41.70504
+   ]
+  },
+  {
+   "id": "adham",
+   "name": "متنزه الأدهم",
+   "area": "في حضن جبال عقدة",
+   "about": "خيل وقهوة بين الجبال",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%A7%D9%84%D8%A3%D8%AF%D9%87%D9%85%20%D8%AD%D8%A7%D9%8A%D9%84",
+   "page": "https://hail.naifalduraywish.com/landmarks.html"
+  },
+  {
+   "id": "turathi",
+   "name": "المطعم التراثي",
+   "area": "حي المحطة، وسط حايل",
+   "about": "بيت على الطراز الطيني من دورين، نصفه مطعم ونصفه متحف. غرفه فيها أسلحة ودلال وحلي وسجاد قديم. تاكل كبسة وجريشًا وخبزًا طازجًا، وفيه جلسات على السطح تشوف منها المدينة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%20%D8%AD%D9%8A%20%D8%A7%D9%84%D9%85%D8%AD%D8%B7%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "nakhat",
+   "name": "نكهة ديرتنا",
+   "area": "حي النقرة",
+   "about": "أكل سعودي بطابع حايل في جو يناسب العائلة. زواره ينصحون بالجريش والمقلوبة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D9%83%D9%87%D8%A9%20%D8%AF%D9%8A%D8%B1%D8%AA%D9%86%D8%A7%20%D8%AD%D9%8A%20%D8%A7%D9%84%D9%86%D9%82%D8%B1%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "nthela",
+   "name": "نثيلة",
+   "area": "حي البحيرة",
+   "about": "مكان للفطور الشعبي. الزوار يذكرون الفول والكبدة والشكشوكة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%86%D8%AB%D9%8A%D9%84%D8%A9%20%D8%AD%D9%8A%20%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "wadi-mubarak",
+   "name": "الوادي المبارك",
+   "area": "حي النقرة",
+   "about": "مطعم سعودي للأكلات التقليدية، والهريس هو الطبق اللي يذكره الزوار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%20%D8%A7%D9%84%D9%86%D9%82%D8%B1%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "lathat-sidda",
+   "name": "لذة السدة",
+   "area": "شارع الأمير سعود بن عبدالمحسن، حي النقرة",
+   "about": "أطباق تقليدية ينصح الزوار منها بالمضيبي والمندي والمقلوبة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D8%B0%D8%A9%20%D8%A7%D9%84%D8%B3%D8%AF%D8%A9%20%D8%A7%D9%84%D9%86%D9%82%D8%B1%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tayyib",
+   "name": "طيّب",
+   "area": "قريب من حي النقرة",
+   "about": "فطور سعودي بأطباق شعبية وجلسة هادئة للعائلة. للمجموعات الكبيرة احجز قبل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B7%D9%8A%D8%A8%20%D9%81%D8%B7%D9%88%D8%B1%20%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "erth",
+   "name": "إرث",
+   "area": "عقدة",
+   "about": "فطور وقهوة في بيت طيني كان بيت عائلة، وحوّله الإخوة إلى مقهى يطبخ فيه شيف من السعودية. بيت العائلة القديم قريب منه ومفتوح للزوار، والجلسات الخارجية أحلى في الشتاء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Erth%20Cafe%20%D9%85%D9%82%D9%87%D9%89%20%D8%A5%D8%B1%D8%AB%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "peacock",
+   "name": "بيكوك",
+   "area": "حي الرصف",
+   "about": "فرع من محمصة سعودية لها عنوان في حايل، مبني عند صخرة كبيرة. أزالوا جزءًا منها وصار فناء بأشجار، وحجارتها المصقولة صارت طاولات. تصميم استوديو موفس، واكتمل في 2025.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D9%88%D9%85%D8%AD%D9%85%D8%B5%D8%A9%20%D8%A8%D9%8A%D9%83%D9%88%D9%83%20%D8%A7%D9%84%D8%B1%D8%B5%D9%81%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "camel-step",
+   "name": "خطوة جمل",
+   "area": "حي البحيرة",
+   "about": "محمصة ومقهى في مبنى قديم كان مهملًا ورجع له الناس في 2024. تشوف جرانيت حايل داخله وخارجه، وموقدًا حجريًا كبيرًا، وجدارًا مخرّمًا تتسلقه النباتات. عندهم تارت بالتمر والشوكولاتة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Camel%20Step%20%D8%AE%D8%B7%D9%88%D8%A9%20%D8%AC%D9%85%D9%84%20%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "aja-salma",
+   "name": "مقهى ومتحف أجا وسلمى",
+   "area": "حي النقرة",
+   "about": "متحف خاص أسسه فهد المحمد الطوب على 4500 متر مربع: قاعة كبيرة للأسلحة والعملات، ومبنى بغرف على طراز بيوت حايل القديمة، وسيارات كلاسيكية. ومعه مقهى خارجي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D9%88%D9%85%D8%AA%D8%AD%D9%81%20%D8%A3%D8%AC%D8%A7%20%D9%88%D8%B3%D9%84%D9%85%D9%89%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "naf-desert",
+   "name": "ناف ذا ديزرت",
+   "area": "توارن",
+   "about": "قهوة مختصة وحلا في جلسات صحراوية مفتوحة. يناسبك إذا كنت راجعًا من محمية توارن، وهي على بعد نحو 2 كم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D8%A7%D9%81%20%D8%B0%D8%A7%20%D8%AF%D9%8A%D8%B2%D8%B1%D8%AA%20%D8%AA%D9%88%D8%A7%D8%B1%D9%86%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hatim-view",
+   "name": "مقاهي مطل حاتم الطائي",
+   "area": "جبل السمراء",
+   "about": "مدرجات فوق جبل السمراء فيها مقاهٍ ومطعم، والمدينة كلها تحتك. أحلى وقتها بعد المغرب إذا اشتغلت الأنوار، والدوام المعلن من 5 العصر إلى 12 الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D9%84%20%D8%AD%D8%A7%D8%AA%D9%85%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%20%D8%AC%D8%A8%D9%84%20%D8%A7%D9%84%D8%B3%D9%85%D8%B1%D8%A7%D8%A1%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "nahla-nakhla",
+   "name": "نحلة ونخلة",
+   "area": "مدينة حايل",
+   "about": "مزرعة حايلية قديمة بين النخل، بجلسات مختلفة وألعاب للأطفال وأكل محلي. دليل روح السعودية يقترحها وقت العصر. المصادر تختلف في مكانها، فافتح الخريطة قبل ما تتحرك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%86%D8%AA%D8%AC%D8%B9%20%D9%86%D8%AD%D9%84%D8%A9%20%D9%88%D9%86%D8%AE%D9%84%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "azizia-farm",
+   "name": "مزرعة العزيزية",
+   "area": "الخطة",
+   "about": "تقطف الزيتون وتشوف كيف يصير زيتًا في المعصرة. وفيها عروض خيل وهجن وطيران شراعي ومساحات للعائلة. الدوام المعلن من 8 الصباح إلى 12 الظهر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AE%D8%B7%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tal-rumman",
+   "name": "تل الرمان",
+   "area": "بين الجبال والنفود، شمال شرق مدينة حايل",
+   "about": "أكثر من 3000 شجرة رمان على ما يزيد عن 5 هكتارات، تمشي بينها وتقطف بيدك. زارها أكثر من 70 ألف زائر في موسم الرمان، فاسأل عن الموسم قبل ما تطلع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AA%D9%84%20%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D9%86%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "muhaymid",
+   "name": "مزرعة محيميد الشمري",
+   "area": "منطقة حايل، قرب محمية الأقحوان",
+   "about": "مبيت ريفي في مزرعة بعيدة عن زحمة المدينة، ومحمية الأقحوان على بعد نحو 1.8 كم منها. السعر يتغير حسب الوحدة والموسم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D9%85%D8%AD%D9%8A%D9%85%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B4%D9%85%D8%B1%D9%8A%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tarhal",
+   "name": "مخيم ترحال",
+   "area": "عقدة، محمية الملك سلمان الملكية",
+   "about": "جلسات عائلية ومسارات مشي وركوب خيل داخل المحمية، وقرية عقدة التاريخية على بعد نحو 1.2 كم. احجز من موقعهم قبل الزيارة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AE%D9%8A%D9%85%20%D8%AA%D8%B1%D8%AD%D8%A7%D9%84%20%D8%B9%D9%82%D8%AF%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "uqdah-stables",
+   "name": "مقهى إسطبلات عقدة",
+   "area": "عقدة",
+   "about": "مقهى مع إسطبل خيل، وفيه أقسام مستقلة للنساء. دليل روح السعودية يقترحه وقت الظهر للعائلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Oqda%20Stables%20%D8%A7%D8%B3%D8%B7%D8%A8%D9%84%D8%A7%D8%AA%20%D8%B9%D9%82%D8%AF%D8%A9%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "aja-park",
+   "name": "مطاعم أجا بارك وشاليهاته",
+   "area": "مشار",
+   "about": "شاليهات وأكواخ ومخيمات بأشكال مختلفة، منها الريفي والشعبي، ومعها مطاعم ومقاهٍ وركوب خيل ومدينة ألعاب تطل على الجبال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%86%D8%AA%D8%B2%D9%87%20%D8%A3%D8%AC%D8%A7%20%D8%A8%D8%A7%D8%B1%D9%83%20%D9%85%D8%B4%D8%A7%D8%B1%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "women-souq",
+   "name": "سوق النساء الجديد",
+   "area": "شمال سوق برزان",
+   "about": "بائعاته يعرضن أكلًا وملابس وأشغال يد من صنعهن، وتشرف عليه جمعية الأسر المنتجة في المنطقة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1%20%D8%A8%D8%B1%D8%B2%D8%A7%D9%86%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hait-souq",
+   "name": "سوق الحائط الشعبي",
+   "area": "محافظة الحائط، جنوب المنطقة",
+   "about": "سوق تقليدي للمنتجات المحلية وأشغال اليد، على بعد نحو 2.2 كم من قرية القرية التراثية في فدك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AD%D8%A7%D8%A6%D8%B7%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A7%D9%84%D8%AD%D8%A7%D8%A6%D8%B7",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "sakura",
+   "name": "ساكورا",
+   "area": "حايل",
+   "about": "محمصة ومقهى بطابع ياباني، فيه ساندويتشات وقهوة مختصة وحلا، ويفتح 24 ساعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Sakura%20Cafe%20%D8%B3%D8%A7%D9%83%D9%88%D8%B1%D8%A7%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "bonchai",
+   "name": "بنشاي",
+   "area": "طريق الملك سعود، حي البحيرة",
+   "about": "مقهى واسع وهادئ بجلسات داخلية وخارجية، قهوة مختصة ومخبوزات وفطور.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%86%D8%B4%D8%A7%D9%8A%20Bonchai%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "strawberry",
+   "name": "حديقة الفراولة",
+   "area": "قرية الودي، نحو 10 كم جنوب حايل",
+   "about": "فراولة في بيوت محمية بالزراعة المائية، تدخل وتقطف بنفسك. ومن محصولها مربى وعصير وفراولة مجمدة. فتحت في 2020.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%AF%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%88%D9%84%D8%A9%20%D8%A7%D9%84%D9%88%D8%AF%D9%8A%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "arsan",
+   "name": "نزل الأرسان",
+   "area": "على طرف النفود، منطقة حايل",
+   "about": "نزل سياحي للمبيت مع ركوب خيل وطلعات نفود. كان من وجهات وسم حائل في نوفمبر 2026.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D8%B2%D9%84%20%D8%A7%D9%84%D8%A3%D8%B1%D8%B3%D8%A7%D9%86%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ramlah",
+   "name": "رملة",
+   "area": "النفود، قرب قرية عقدة",
+   "about": "مخيم وشركة رحلات من حايل: مبيت في الصحراء، وتطعيس وسفاري، وتجربة الركايب، ورصد نجوم. دشّنها وزير السياحة في نوفمبر 2024، والحجز من موقعهم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%86%D8%AA%D8%AC%D8%B9%20%D8%B1%D9%85%D9%84%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "nasriyah",
+   "name": "مخيم الناصرية",
+   "area": "محمية الملك سلمان الملكية، قريب من توارن",
+   "about": "جلسات عائلية ومناسبات ومسارات مشي داخل المحمية، ومحمية توارن على بعد نحو 6 كم. الشتاء أنسب وقت له.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AE%D9%8A%D9%85%20%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%D9%8A%D8%A9%20%D8%AA%D9%88%D8%A7%D8%B1%D9%86%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "aqhwan",
+   "name": "محمية الأقحوان",
+   "area": "شمال مدينة حايل",
+   "about": "جلسة في الطبيعة حول شبّة النار، والعيال يطعمون الحيوانات. اسأل عن وقت الزيارة قبل ما تروح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D9%82%D8%AD%D9%88%D8%A7%D9%86%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hamees",
+   "name": "حميس وكباب",
+   "area": "قريب من حي النقرة",
+   "about": "مطعم محلي اسمه هو طبقه: الحميس والكباب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AD%D9%85%D9%8A%D8%B3%20%D9%88%D9%83%D8%A8%D8%A7%D8%A8%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "face-to-face",
+   "name": "فيس تو فيس",
+   "area": "شارع الراجحي",
+   "about": "أكل إيطالي في مبنى على الطراز النجدي يطل على الجبال، ومعه مقهى. الدوام المعلن 24 ساعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%8A%D8%B3%20%D8%AA%D9%88%20%D9%81%D9%8A%D8%B3%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%88%D9%83%D9%88%D9%81%D9%8A%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "karaz",
+   "name": "كرز",
+   "area": "حي أجا، وله فرع ثانٍ في المدينة",
+   "about": "محل قهوة مختصة، ومحاصيله تنباع في متاجر قهوة سعودية ثانية. جرّب عندهم القهوة المقطرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%B1%D8%B2%20%D9%82%D9%87%D9%88%D8%A9%20%D9%85%D8%AE%D8%AA%D8%B5%D8%A9%20%D8%AD%D9%8A%20%D8%A3%D8%AC%D8%A7%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tumairat",
+   "name": "تميرات حائل",
+   "area": "متجر إلكتروني",
+   "about": "تمور المنطقة بأسمائها: فنخاء الكهفة، وحلوة بقعاء، والداحسية، ومنها مجروش. تطلبها قبل السفر أو بعده.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AC%D8%B1%20%D8%AA%D9%85%D9%8A%D8%B1%D8%A7%D8%AA%20%D8%AD%D8%A7%D8%A6%D9%84",
+   "page": "https://hail.naifalduraywish.com/eat.html"
+  }
+ ]
+}
