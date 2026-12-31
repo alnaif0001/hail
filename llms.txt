@@ -59,3 +59,4 @@
 - [جولة سلمى](https://hail.naifalduraywish.com/tour-salma.html): الفوهات وحصن فيد
 - [رتّب رحلتك](https://hail.naifalduraywish.com/trip.html): خطة على مقاسك
 - [عن الدليل](https://hail.naifalduraywish.com/about.html): الإعداد والمصادر والصور
+- [سياسة الموقع](https://hail.naifalduraywish.com/policy.html): موقع شخصي مستقل، والخصوصية، وطلب التصحيح أو الحذف
